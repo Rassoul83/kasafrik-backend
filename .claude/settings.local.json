@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan *)",
+      "Read(//c/Users/CAMQP/Desktop/kasafrik/**)",
+      "Read(//c/Users/CAMQP/Desktop/kasafrik/kasafrik-frontend/**)"
+    ]
+  }
+}
